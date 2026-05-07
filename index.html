@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Tanjiro Runner – Platformer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hud">
+    <div class="brand">🗡️ Tanjiro Runner</div>
+    <div class="stats">
+      Skor: <span id="score">0</span> • Nyawa: <span id="lives">3</span> • Level: <span id="level">1-1</span>
+    </div>
+    <div class="controls">
+      <button id="btnMusic" class="chip">🔊 Musik</button>
+      <button id="btnPause" class="chip">⏸️ Jeda</button>
+      <button id="btnRestart" class="chip">🔄 Ulang</button>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="game" width="960" height="540" aria-label="Tanjiro Runner"></canvas>
+    <div id="message" class="message">Siap!</div>
+  </main>
+
+  <!-- Touch controls for mobile -->
+  <div class="touchpad">
+    <button class="btn" id="btnLeft" aria-label="kiri">◀</button>
+    <button class="btn" id="btnJump" aria-label="lompat">⤴</button>
+    <button class="btn" id="btnRight" aria-label="kanan">▶</button>
+  </div>
+
+  <footer class="help">
+    Kontrol: ← → untuk bergerak, Z/Spasi/↑ untuk lompat. Sentuh tombol untuk HP.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
